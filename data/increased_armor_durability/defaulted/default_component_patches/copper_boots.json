@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:copper_boots",
+  "patch": {
+    "minecraft:max_damage": 215
+  }
+}

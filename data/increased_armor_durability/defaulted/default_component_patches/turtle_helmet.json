@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:turtle_helmet",
+  "patch": {
+    "minecraft:max_damage": 413
+  }
+}

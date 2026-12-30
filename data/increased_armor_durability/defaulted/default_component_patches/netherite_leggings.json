@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:netherite_leggings",
+  "patch": {
+    "minecraft:max_damage": 833
+  }
+}

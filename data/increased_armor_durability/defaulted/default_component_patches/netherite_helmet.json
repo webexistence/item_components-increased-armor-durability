@@ -1,0 +1,6 @@
+{
+  "elements": "minecraft:netherite_helmet",
+  "patch": {
+    "minecraft:max_damage": 611
+  }
+}
